@@ -11,7 +11,7 @@ const About = () => {
                 About me
             </h1>
 
-            <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="grid md:grid-cols-2 gap-12 items-center"> 
 
                 {/* Image */}
                 <div>

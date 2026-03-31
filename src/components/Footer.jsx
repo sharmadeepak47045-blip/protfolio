@@ -19,7 +19,7 @@ const Footer = () => {
 
           <div className="flex items-center justify-center gap-2">
             <FaEnvelope className="text-pink-500" />
-            <span>deepak@gmail.com</span>
+            <span>sharmadeepak47045@gmail.com</span>
           </div>
 
           <div className="flex items-center justify-center gap-2">
